@@ -1,0 +1,42 @@
+import { useNavigate } from 'react-router-dom'
+
+export default function SingpassLogin() {
+  const navigate = useNavigate()
+
+  return (
+    <div className="min-h-screen w-full flex flex-col md:flex-row cursor-pointer" onClick={() => navigate('/singpass-data-consent')}>
+      <div className="w-full md:flex-1 flex flex-col justify-center items-center p-[24px] md:p-[48px] bg-white bg-gradient-to-b from-[#005eb8]/7 to-[#5c55eb]/7">
+        <div className="w-full max-w-[420px] flex flex-col items-center gap-[32px] p-[32px] bg-white/70 bg-[radial-gradient(circle,_rgba(255,255,255,0.56)_0%,_rgba(255,255,255,0.08)_100%)] rounded-[24px] shadow-[0px_1px_4px_0px_rgba(0,0,0,0.05)]">
+          <div className="flex flex-col items-center gap-[12px]">
+            <img src="/images/62d3a6c0d54a.png" className="w-[100px] h-[50px]" alt="UOI Logo" />
+            <h1 className="font-[Noto_Sans] text-[28px] md:text-[32px] font-bold leading-[33.6px] md:leading-[38.4px] text-center text-[#212121]">
+              Log in with Singpass
+            </h1>
+            <p className="font-[Noto_Sans] text-[14px] md:text-[16px] leading-[21px] md:leading-[24px] text-center text-[#212121]">
+              You will be redirected to Singpass to log in securely.
+            </p>
+          </div>
+          <div className="flex flex-col items-center gap-[24px] w-full">
+            <button className="cursor-pointer hover:opacity-90 transition-opacity">
+              <img src="/images/26993fa52716.png" className="w-[200px] h-[42px]" alt="Singpass" />
+            </button>
+          </div>
+        </div>
+
+        <div className="flex flex-col gap-[12px] w-full max-w-[420px] mt-[24px]">
+          <p className="font-[Noto_Sans] text-[14px] leading-[21px] text-center text-[#6e6e6e]">
+            Don't have a Singpass account?{' '}
+            <span className="text-[#0d6efd] cursor-pointer hover:underline">Sign up for Singpass</span>
+          </p>
+          <p className="font-[Noto_Sans] text-[14px] leading-[21px] text-center text-[#6e6e6e]">
+            If you're experiencing login issues, please contact us at{' '}
+            <span className="text-[#0d6efd]">help@uoi.com.sg</span>.
+          </p>
+        </div>
+      </div>
+      <div className="hidden md:block md:flex-1">
+        <img src="/images/e71174de16dc.jpg" className="w-full h-full object-cover" alt="Insurance" />
+      </div>
+    </div>
+  )
+}
